@@ -18,7 +18,7 @@ static std::string request_via_tcp(const std::string &request) {
         return "";
     }
 
-    // Send the request
+    // Send the request body
     send_all_tcp(sockfd, request);
 
     // Disable sending on client socket to signal to main server that it is finished sending the request.
