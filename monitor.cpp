@@ -29,6 +29,7 @@ static std::string request_via_tcp(const std::string &request) {
 
     // Close the socket after receiving the response
     close(sockfd);
+    
     return resp;
 }
 
